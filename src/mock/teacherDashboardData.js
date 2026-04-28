@@ -1,0 +1,98 @@
+export const teacherDashboardData = {
+  name: "Dr. Meera Iyer",
+  department: "Computer Science",
+  academicYear: "2025-26",
+  term: "Term II",
+  stats: [
+    {
+      id: "classes",
+      label: "Active Classes",
+      value: 5,
+      helperText: "Sections assigned for the current term",
+    },
+    {
+      id: "students",
+      label: "Students",
+      value: 184,
+      helperText: "Learners across all assigned courses",
+    },
+    {
+      id: "grading",
+      label: "To Grade",
+      value: 27,
+      helperText: "Submissions pending evaluation",
+    },
+  ],
+  schedule: [
+    {
+      id: "SCH-001",
+      time: "09:00 AM",
+      course: "Data Structures",
+      section: "CSE-231 / Section A",
+      room: "Lab 204",
+    },
+    {
+      id: "SCH-002",
+      time: "11:30 AM",
+      course: "Database Systems",
+      section: "CSE-312 / Section B",
+      room: "Room 118",
+    },
+    {
+      id: "SCH-003",
+      time: "02:00 PM",
+      course: "Mentoring Hour",
+      section: "Second Year Cohort",
+      room: "Faculty Block",
+    },
+  ],
+  classes: [
+    {
+      id: "CSE-231",
+      name: "Data Structures",
+      section: "Section A",
+      students: 48,
+      attendance: 92,
+      pendingGrades: 12,
+    },
+    {
+      id: "CSE-312",
+      name: "Database Systems",
+      section: "Section B",
+      students: 42,
+      attendance: 89,
+      pendingGrades: 6,
+    },
+    {
+      id: "CSE-408",
+      name: "Software Engineering",
+      section: "Section C",
+      students: 36,
+      attendance: 95,
+      pendingGrades: 9,
+    },
+  ],
+  gradingQueue: [
+    {
+      id: "GRD-001",
+      title: "Assignment 3: Trees and Graphs",
+      course: "Data Structures",
+      submissions: "12 pending",
+      due: "Due today",
+    },
+    {
+      id: "GRD-002",
+      title: "SQL Lab Assessment",
+      course: "Database Systems",
+      submissions: "6 pending",
+      due: "Due tomorrow",
+    },
+    {
+      id: "GRD-003",
+      title: "Sprint Review Notes",
+      course: "Software Engineering",
+      submissions: "9 pending",
+      due: "Due Apr 30",
+    },
+  ],
+};
